@@ -37,7 +37,10 @@ public class CountriesController(ILogger<CountriesController> logger) : Controll
 
         if (_countries.Exists(c => c.Alpha2Code.Equals(country.Alpha2Code, StringComparison.OrdinalIgnoreCase)))
         {
-            throw new InvalidOperationException($"A country with code '{country.Alpha2Code}' already exists.");
+            return Problem(
+                statusCode: StatusCodes.Status409Conflict,
+                title: "Conflict",
+                detail: $"A country with code '{country.Alpha2Code}' already exists.");
         }
 
         // Simulate adding it to the list (not persisted)

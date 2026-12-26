@@ -7,6 +7,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Logging.API", "src\Logging.API\Logging.API.csproj", "{1B581A52-E0FC-838A-7871-68D09DA57B06}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{0C88DD14-F956-CE84-757C-A364CCF449FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Logging.API.Tests", "test\Logging.API.Tests\Logging.API.Tests.csproj", "{EC115358-261A-49A1-891E-50333593655F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -17,12 +21,17 @@ Global
 		{1B581A52-E0FC-838A-7871-68D09DA57B06}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1B581A52-E0FC-838A-7871-68D09DA57B06}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1B581A52-E0FC-838A-7871-68D09DA57B06}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC115358-261A-49A1-891E-50333593655F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC115358-261A-49A1-891E-50333593655F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC115358-261A-49A1-891E-50333593655F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC115358-261A-49A1-891E-50333593655F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{1B581A52-E0FC-838A-7871-68D09DA57B06} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{EC115358-261A-49A1-891E-50333593655F} = {0C88DD14-F956-CE84-757C-A364CCF449FC}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {93761628-DB5A-4100-8E55-F9CBF4FB67C1}

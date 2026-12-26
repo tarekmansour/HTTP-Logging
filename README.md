@@ -30,6 +30,9 @@ ASP.NET Core 8 introduced a set of additional configuration options that I belie
 ### Configuration
 - checkout the official documentation: [HTTP logging in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/http-logging/?view=aspnetcore-8.0)
 
+### What this sample logs
+Only the method, path, status code and duration. `HttpLoggingFields.All` also records headers and bodies, which can contain personal data or secrets.
+
 ## Interceptors
 The configuration options for HTTP logging are somewhat limited, primarily allowing you to specify which fields and headers should be logged. This is where interceptors become particularly useful.
 
